@@ -70,6 +70,8 @@ public final class ProcessorConstants {
 
 	public static final String AI_DATA = "AIData";
 
+	public static final String SLINGSHOT = "Slingshot";
+
 	private ProcessorConstants() {
 		// This class should not be instantiable
 	}
