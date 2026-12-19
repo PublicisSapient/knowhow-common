@@ -12,5 +12,7 @@ import com.publicissapient.kpidashboard.common.model.slingshot.SlingshotTask;
 @Repository
 public interface SlingshotTaskRepository extends MongoRepository<SlingshotTask, ObjectId> {
 
-	List<SlingshotTask> findByTaskIdIn(Collection<String> taskIds);
+	List<SlingshotTask> findByBasicProjectConfigIdAndTaskIdIn(ObjectId basicProjectConfigId, Collection<String> taskIds);
+
+	void deleteByProjectToolConfigId(ObjectId projectToolConfigId);
 }

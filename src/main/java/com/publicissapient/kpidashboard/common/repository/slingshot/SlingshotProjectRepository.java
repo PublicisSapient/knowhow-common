@@ -12,5 +12,8 @@ import com.publicissapient.kpidashboard.common.model.slingshot.SlingshotProject;
 @Repository
 public interface SlingshotProjectRepository extends MongoRepository<SlingshotProject, ObjectId> {
 
-	List<SlingshotProject> findByProjectIdIn(Collection<String> projectIds);
+	List<SlingshotProject> findByBasicProjectConfigIdAndProjectIdIn(ObjectId basicProjectConfigId,
+			Collection<String> projectIds);
+
+	void deleteByProjectToolConfigId(ObjectId projectToolConfigId);
 }

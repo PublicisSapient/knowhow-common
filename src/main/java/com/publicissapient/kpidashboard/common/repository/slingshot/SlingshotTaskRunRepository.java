@@ -12,5 +12,7 @@ import com.publicissapient.kpidashboard.common.model.slingshot.SlingshotTaskRun;
 @Repository
 public interface SlingshotTaskRunRepository extends MongoRepository<SlingshotTaskRun, ObjectId> {
 
-	List<SlingshotTaskRun> findByRunIdIn(Collection<String> runIds);
+	List<SlingshotTaskRun> findByBasicProjectConfigIdAndRunIdIn(ObjectId basicProjectConfigId, Collection<String> runIds);
+
+	void deleteByProjectToolConfigId(ObjectId projectToolConfigId);
 }

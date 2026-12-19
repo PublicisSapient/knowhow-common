@@ -3,9 +3,10 @@ package com.publicissapient.kpidashboard.common.model.slingshot;
 import java.time.Instant;
 
 import org.bson.types.ObjectId;
-import org.springframework.data.annotation.Id;
-import org.springframework.data.mongodb.core.index.Indexed;
+import org.springframework.data.mongodb.core.index.CompoundIndex;
 import org.springframework.data.mongodb.core.mapping.Document;
+
+import com.publicissapient.kpidashboard.common.model.generic.BasicModel;
 
 import lombok.Getter;
 import lombok.Setter;
@@ -13,13 +14,21 @@ import lombok.Setter;
 @Getter
 @Setter
 @Document("slingshot_task")
-public class SlingshotTask {
+@CompoundIndex(def = "{'basicProjectConfigId': 1, 'taskId': 1}", name = "basicProjectConfigId_1_taskId_1", unique = true)
+public class SlingshotTask extends BasicModel {
 
-	@Id
-	private ObjectId id;
+	private ObjectId processorId;
+	private ObjectId basicProjectConfigId;
+	private ObjectId projectToolConfigId;
 
-	@Indexed(unique = true)
+	/** Slingshot task id. */
 	private String taskId;
+
+	/** Slingshot id of the project this task belongs to. */
+	private String projectId;
+
+	/** Workflow the task runs by default (task additionalData.defaultWorkflow). */
+	private String defaultWorkflowId;
 
 	private String taskName;
 	private String description;
