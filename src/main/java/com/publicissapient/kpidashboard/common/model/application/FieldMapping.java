@@ -756,6 +756,12 @@ public class FieldMapping extends FieldMappingHistory implements Cloneable {
 
 	private String thresholdValueKPI213;
 
+	// Workflow usage KPIs (Slingshot / Workflow): Workflow Runs, Workflow Success
+	// Rate
+	private String thresholdValueKPI229;
+
+	private String thresholdValueKPI233;
+
 	// Lead Time For Change (Slingshot / DORA speed) - kpi214
 	@Builder.Default
 	private String productionBranchKPI214 = "master";
