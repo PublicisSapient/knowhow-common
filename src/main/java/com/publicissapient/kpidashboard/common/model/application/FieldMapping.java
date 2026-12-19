@@ -756,9 +756,11 @@ public class FieldMapping extends FieldMappingHistory implements Cloneable {
 
 	private String thresholdValueKPI213;
 
-	// Workflow usage KPIs (Slingshot / Workflow): Workflow Runs, Workflow Success
-	// Rate
+	// Workflow usage KPIs (Slingshot / Workflow): Workflow Runs, Tokens per Run,
+	// Workflow Success Rate
 	private String thresholdValueKPI229;
+
+	private String thresholdValueKPI230;
 
 	private String thresholdValueKPI233;
 

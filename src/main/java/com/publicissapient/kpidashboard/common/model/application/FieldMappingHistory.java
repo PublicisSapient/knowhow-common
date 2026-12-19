@@ -619,6 +619,7 @@ public class FieldMappingHistory extends BasicModel {
 	private List<ConfigurationHistoryChangeLog> historythresholdValueKPI212;
 	private List<ConfigurationHistoryChangeLog> historythresholdValueKPI213;
 	private List<ConfigurationHistoryChangeLog> historythresholdValueKPI229;
+	private List<ConfigurationHistoryChangeLog> historythresholdValueKPI230;
 	private List<ConfigurationHistoryChangeLog> historythresholdValueKPI233;
 	private List<ConfigurationHistoryChangeLog> historythresholdValueKPI311;
 	private List<ConfigurationHistoryChangeLog> historyjiraFieldsSelectionKPI311;
