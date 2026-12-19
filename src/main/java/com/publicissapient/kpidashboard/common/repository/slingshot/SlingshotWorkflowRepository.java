@@ -15,5 +15,7 @@ public interface SlingshotWorkflowRepository extends MongoRepository<SlingshotWo
 	List<SlingshotWorkflow> findByBasicProjectConfigIdAndWorkflowIdIn(ObjectId basicProjectConfigId,
 			Collection<String> workflowIds);
 
+	List<SlingshotWorkflow> findByBasicProjectConfigId(ObjectId basicProjectConfigId);
+
 	void deleteByProjectToolConfigId(ObjectId projectToolConfigId);
 }
